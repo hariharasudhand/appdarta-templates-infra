@@ -23,4 +23,4 @@ spec:
   - scaffold
 templatesApiVersion: '1'
 provenance:
-  signature: sha256:f599e9380375edb4bc6db9017eb810b608d33ce8134507901fbd6725f3301940
+  signature: sha256:654713d8d5d81c29a0dcc5e379a9fdd6fb35b4349d4b2590a1ecb6cdbefa6c76

@@ -9,4 +9,4 @@ spec:
   patternKind: redis-local
 templatesApiVersion: '1'
 provenance:
-  signature: sha256:13e80ddd3e24e972ae020573ba3f46a8b6973708d629a9baeac742b1c395f283
+  signature: sha256:7abca7d0f05652e1b1ce66440360958b0af52df4cfc2bfccd55429ca6cdb56ce

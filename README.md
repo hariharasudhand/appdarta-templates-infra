@@ -5,10 +5,10 @@ Structure-only scaffolds for the **infra** tech stack.
 Part of [appdarta-template-registry](https://github.com/hariharasudhand/appdarta-template-registry).
 Requires the [Darta Framework](https://github.com/hariharasudhand/appdarta-framework).
 
-## Usage
+## Bundles
 
-```bash
-export DARTA_TEMPLATE_REGISTRY_PATH=/path/to/appdarta-template-registry
-darta templates sync
-darta templates list --tech Infra
-```
+- `chromadb-local-infra` — `stacks/infra/chromadb-local/infra/chromadb-local-infra`
+- `kafka-local-infra` — `stacks/infra/kafka-local/infra/kafka-local-infra`
+- `nats-local-infra` — `stacks/infra/nats-local/infra/nats-local-infra`
+- `postgres-local-infra` — `stacks/infra/postgres-local/infra/postgres-local-infra`
+- `redis-local-infra` — `stacks/infra/redis-local/infra/redis-local-infra`
